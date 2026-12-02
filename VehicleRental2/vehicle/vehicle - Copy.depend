@@ -1,0 +1,131 @@
+# depslib dependency file v1.0
+1795767122 source:c:\users\user\downloads\vehiclerental_v2\vehiclerental2\vehicle\main.c
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+	"common.h"
+	"auth.h"
+
+1795767352 source:c:\users\user\downloads\vehiclerental_v2\vehiclerental2\admin.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"common.h"
+	"admin.h"
+	"auth.h"
+	"vehicle.h"
+	"rental.h"
+	"discount.h"
+	"maintenance.h"
+
+1795767530 c:\users\user\downloads\vehiclerental_v2\vehiclerental2\common.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<time.h>
+	<ctype.h>
+
+1795767352 c:\users\user\downloads\vehiclerental_v2\vehiclerental2\admin.h
+
+1795960542 c:\users\user\downloads\vehiclerental_v2\vehiclerental2\auth.h
+
+1795767807 c:\users\user\downloads\vehiclerental_v2\vehiclerental2\vehicle.h
+
+1795767898 c:\users\user\downloads\vehiclerental_v2\vehiclerental2\rental.h
+
+1795768085 c:\users\user\downloads\vehiclerental_v2\vehiclerental2\discount.h
+
+1795768259 c:\users\user\downloads\vehiclerental_v2\vehiclerental2\maintenance.h
+
+1795767531 source:c:\users\user\downloads\vehiclerental_v2\vehiclerental2\common.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<time.h>
+	<ctype.h>
+	<conio.h>
+	"common.h"
+
+1795767677 source:c:\users\user\downloads\vehiclerental_v2\vehiclerental2\auth.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<time.h>
+	<ctype.h>
+	<conio.h>
+	"auth.h"
+	"common.h"
+	"admin.h"
+	"staff.h"
+	"customer.h"
+
+1795768364 c:\users\user\downloads\vehiclerental_v2\vehiclerental2\staff.h
+
+1795768259 c:\users\user\downloads\vehiclerental_v2\vehiclerental2\customer.h
+
+1795767807 source:c:\users\user\downloads\vehiclerental_v2\vehiclerental2\vehicle.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"common.h"
+	"vehicle.h"
+
+1795767898 source:c:\users\user\downloads\vehiclerental_v2\vehiclerental2\rental.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<time.h>
+	<ctype.h>
+	"common.h"
+	"rental.h"
+	"vehicle.h"
+
+1795767987 source:c:\users\user\downloads\vehiclerental_v2\vehiclerental2\payment.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<time.h>
+	"common.h"
+	"payment.h"
+
+1795767987 c:\users\user\downloads\vehiclerental_v2\vehiclerental2\payment.h
+
+1795768085 source:c:\users\user\downloads\vehiclerental_v2\vehiclerental2\discount.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+	"common.h"
+	"discount.h"
+
+1795768259 source:c:\users\user\downloads\vehiclerental_v2\vehiclerental2\customer.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<time.h>
+	"common.h"
+	"customer.h"
+	"rental.h"
+	"payment.h"
+	"discount.h"
+
+1795768259 source:c:\users\user\downloads\vehiclerental_v2\vehiclerental2\maintenance.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<time.h>
+	"common.h"
+	"maintenance.h"
+
+1795768364 source:c:\users\user\downloads\vehiclerental_v2\vehiclerental2\staff.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"common.h"
+	"staff.h"
+	"vehicle.h"
+	"rental.h"
+	"payment.h"
+	"discount.h"
+	"maintenance.h"
+
