@@ -1,9 +1,0 @@
-1,toyota axio,car,60.00,Available
-2,toyota noah,car,65.00,Maintenance
-4,honda city,car,55.00,Rented
-5,yamaha fz5,bike,25.00,Rented
-6,noah,car,55.00,Available
-7,axio,car,67.00,Available
-8,corola,car,33.00,Available
-9,honda city,car,54.00,Available
-10,honda,bike,22.00,Available
